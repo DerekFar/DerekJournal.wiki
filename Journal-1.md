@@ -1,8 +1,8 @@
 # Number Systems – Decimal, Binary, Octal and Hexadecimal
 The article talks about four different number systems. 
-Base 10 (Decimal)	Numbers 0-9 
-Base 2 (Binary)	        Numbers 0 & 1 
-Base 8 (Octal) 	        Numbers 0-7 
+Base 10 (Decimal)	Numbers 0-9;
+Base 2 (Binary)	        Numbers 0 & 1;
+Base 8 (Octal) 	        Numbers 0-7;
 Base 16 (Hexadecimal) 	Numbers 0-9 & letters A-F 
 
 Since the binary number system is based on zeros and ones each position is worth times more than the previous (hence the name base 2). In base 8 you can only use numbers 0-7 so 1010 is 12 in base 8 (octal). Zero is arguably one of the most important numbers because of its place holding power. 
