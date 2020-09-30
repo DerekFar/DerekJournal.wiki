@@ -1,6 +1,5 @@
-Number Systems – Decimal, Binary, Octal and Hexadecimal
+# Number Systems – Decimal, Binary, Octal and Hexadecimal
 The article talks about four different number systems. 
-Number System 	        Represented by:
 Base 10 (Decimal)	Numbers 0-9 
 Base 2 (Binary)	        Numbers 0 & 1 
 Base 8 (Octal) 	        Numbers 0-7 
@@ -9,25 +8,7 @@ Base 16 (Hexadecimal) 	Numbers 0-9 & letters A-F
 Since the binary number system is based on zeros and ones each position is worth times more than the previous (hence the name base 2). In base 8 you can only use numbers 0-7 so 1010 is 12 in base 8 (octal). Zero is arguably one of the most important numbers because of its place holding power. 
 This article was very helpful in helping me understand how different number systems like binary and hexadecimal work. I recommend anyone who wants to learn about these number systems to give this article a read. It really simplified the material and now I can safely say I understand the basic rules of these number systems. 
 Hexadecimal Notation 
-A single hex digit can be represented by 4 binary digits. 
-Decimal	Hex
-0	0
-1	1
-2	2
-3	3
-4	4
-5	5
-6	6
-7	7
-8	8
-9	9
-10	A
-11	B
-12	C
-13	D
-14	E
-15	F
-
+A single hex digit can be represented by 4 binary digits. 0-9 is the same as base 10, 10 is A, 11 is B, 12 is C, 13 is D, 14 is E, 15 is F! 
 0X & 0x both represent the use of hexadecimal numbers. You can write hexadecimal numbers in either lower case or uppercase (1b is the same as 1B)
 0x3C to Base 10. Break up 3 and C, write down the binary value for each, then combine the values and find decimal value! 
 •	3=0011b 
